@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RK Enterprises Cyber Zone, Doda Mafi, Chitrakoot. Jan Seva Kendra, banking and online services.">
+<title>RK Enterprises Cyber Zone | Jan Seva Kendra</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #20232a;
+  line-height: 1.6;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #ff3030;
+}
+
+.logo span {
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ff3030;
+}
+
+.hero {
+  background: linear-gradient(130deg, #111, #3c0909, #c51622);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.hero h1 span {
+  color: #ff4242;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 23px;
+  margin: 6px;
+  border-radius: 6px;
+  background: #e51e2a;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #b80d18;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid white;
+}
+
+section {
+  padding: 55px 7%;
+}
+
+.heading {
+  text-align: center;
+  font-size: 29px;
+  margin-bottom: 10px;
+  color: #181818;
+}
+
+.subheading {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.about {
+  background: white;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+}
+
+.owner {
+  color: #d71925;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.services {
+  background: #f5f6fa;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.service-card {
+  background: white;
+  padding: 23px;
+  border-radius: 12px;
+  border-bottom: 3px solid #e51e2a;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card h3 {
+  color: #c81722;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.service-card ul {
+  padding-left: 20px;
+}
+
+.service-card li {
+  margin: 7px 0;
+  font-size: 14px;
+}
+
+.contact {
+  background: white;
+  text-align: center;
+}
+
+.contact-box {
+  max-width: 650px;
+  margin: auto;
+  background: #f5f5f5;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.contact-box p {
+  margin: 12px 0;
+}
+
+.contact-box strong {
+  color: #c81722;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+footer span {
+  color: #ff3030;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  background: #20b85a;
+  color: white;
+  text-decoration: none;
+  padding: 13px 17px;
+  border-radius: 35px;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #888;
+  z-index: 10;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 65px 15px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  section {
+    padding: 42px 5%;
+  }
+
+  .heading {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">RK <span>ENTERPRISES</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Welcome to <span>RK Enterprises</span></h1>
+  <p>Cyber Zone | Jan Seva Kendra</p>
+  <p>आपकी सभी ऑनलाइन एवं डिजिटल सेवाओं का एक विश्वसनीय केंद्र।</p>
+  <a class="btn" href="#services">हमारी सेवाएँ</a>
+  <a class="btn btn-outline" href="https://wa.me/919792487887">WhatsApp करें</a>
+</div>
+
+<section class="about" id="about">
+  <h2 class="heading">About Our Center</h2>
+  <p class="subheading">हमारे बारे में</p>
+  <p>
+    RK Enterprises Cyber Zone में विभिन्न प्रकार की
+    जन सेवा, बैंकिंग और ऑनलाइन आवेदन संबंधी सेवाएँ
+    उपलब्ध हैं। हमारा उद्देश्य लोगों को डिजिटल सेवाएँ
+    आसानी से उपलब्ध कराने में सहायता करना है।
+  </p>
+  <p class="owner">Proprietor / Contact Person: Abhishek Vishwakarma</p>
+  <p><strong>स्थान:</strong> Doda Mafi, Chitrakoot, Uttar Pradesh</p>
+</section>
+
+<section class="services" id="services">
+  <h2 class="heading">Our Services</h2>
+  <p class="subheading">हमारे यहाँ उपलब्ध प्रमुख सेवाएँ</p>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <h3>🏦 बैंकिंग सेवाएँ</h3>
+      <ul>
+        <li>उत्तर प्रदेश ग्रामीण बैंक (बैंक मित्र)</li>
+        <li>कैश जमा एवं निकासी</li>
+        <li>बैंक खाता खोलना</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>📄 सरकारी दस्तावेज</h3>
+      <ul>
+        <li>जन्म एवं मृत्यु प्रमाण पत्र</li>
+        <li>आय, जाति एवं निवास प्रमाण पत्र</li>
+        <li>चरित्र प्रमाण पत्र</li>
+        <li>खतौनी एवं वरासत</li>
+        <li>राशन कार्ड</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>🏛️ सरकारी योजनाएँ</h3>
+      <ul>
+        <li>वृद्धा पेंशन</li>
+        <li>विधवा पेंशन</li>
+        <li>विकलांग पेंशन</li>
+        <li>किसान सम्मान निधि</li>
+        <li>कन्या सुमंगला</li>
+        <li>पारिवारिक लाभ</li>
+        <li>ई-श्रम एवं आयुष्मान</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>💻 ऑनलाइन सेवाएँ</h3>
+      <ul>
+        <li>ड्राइविंग लाइसेंस</li>
+        <li>तत्काल टिकट बुकिंग</li>
+        <li>बिजली बिल भुगतान</li>
+        <li>ITR फाइलिंग</li>
+        <li>सभी प्रकार के ऑनलाइन आवेदन</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>🚗 वाहन सेवाएँ</h3>
+      <ul>
+        <li>सभी प्रकार के वाहन बीमा</li>
+        <li>वाहन प्रदूषण प्रमाण पत्र</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="heading">Contact Us</h2>
+  <p class="subheading">हमसे संपर्क करें</p>
+
+  <div class="contact-box">
+    <p><strong>Business:</strong> RK Enterprises Cyber Zone</p>
+    <p><strong>Contact Person:</strong> Abhishek Vishwakarma</p>
+    <p><strong>Mobile:</strong> +91 97924 87887</p>
+    <p><strong>Address:</strong> Doda Mafi, Chitrakoot, UP</p>
+    <p><strong>Working Hours:</strong> 24 Hours (as listed)</p>
+
+    <a class="btn" href="tel:+919792487887">📞 Call Now</a>
+
+    <a class="btn" href="https://wa.me/919792487887">
+      WhatsApp
+    </a>
+
+    <a class="btn" href="https://maps.app.goo.gl/Y8AvP4mkTvVqXKgA7?g_st=ac" target="_blank" rel="noopener">
+      📍 Get Directions
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>RK Enterprises Cyber Zone</span></p>
+  <p>Designed with care | Chitrakoot, Uttar Pradesh</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919792487887">
+  WhatsApp
+</a>
+
+</body>
+  </html>
+  
